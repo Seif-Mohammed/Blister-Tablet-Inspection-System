@@ -1,6 +1,7 @@
 # Blister Tablet Inspection System
 
 A Windows machine-vision starter project for inspecting pharmaceutical blister packs through a **LabVIEW GUI + native C++ DLL**.
+<img width="1435" height="730" alt="image" src="https://github.com/user-attachments/assets/8b1b5025-40d9-4dff-aaa2-98bef8050230" />
 
 > **Project status:** starter implementation / engineering prototype. It is not validated for GMP production use and must not be used as the sole release control for pharmaceutical products.
 
