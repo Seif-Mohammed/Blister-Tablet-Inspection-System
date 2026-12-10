@@ -1,0 +1,20 @@
+{
+  "recipe_name": "Example_10_Cavity_Blister",
+  "image": {
+    "width": 1920,
+    "height": 1200,
+    "pixel_format": "BGR8"
+  },
+  "inspection": {
+    "min_occupancy_ratio": 0.15,
+    "min_mean_intensity": 25,
+    "max_mean_intensity": 245,
+    "threshold_value": 80,
+    "threshold_is_inverse": false
+  },
+  "pockets": [
+    { "id": 0, "x": 100, "y": 150, "width": 90, "height": 90 },
+    { "id": 1, "x": 220, "y": 150, "width": 90, "height": 90 }
+  ],
+  "_note": "Illustrative coordinates only. Calibrate ROIs for the actual camera, blister and optics."
+}
